@@ -1,0 +1,43 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Registration Form</title>
+</head>
+<body>
+    <div class="container">
+    <h2>Registration Form</h2>
+    <form id = "registrationform">
+
+    <label>Full Name</label>
+    <input type = "email" id = "email" placeholder = "enter your mail">
+
+    <label>password</label>
+    <input type = "password" id = "password" placeholder = "enter password">
+
+    <label>Confirm password</label>
+    <input type = "password" id = "confirm password" placeholder = "confirm Password">
+    <label>Gender</label>
+    <div class = "gender">
+    <input type = "radio" name = "gender">male
+    <input type = "radio" name = "gender">female
+    </div>
+    <br>
+    <label for = "course">Course</label>
+    <select id = "course" required>
+        <option value = "">Select Course</option>
+        <option value = "BCA">BCA</option>
+        <option value = "BBA">BBA</option>
+        <option value = "MBA">MBA</option>
+        <option value = "BTECH">BTECH</option>
+    </select>
+
+    <br><br>
+    <button type = "submit">Register</button>
+    <p id = "message"></p>
+    </form>
+    </div>
+    
+</body>
+</html>
